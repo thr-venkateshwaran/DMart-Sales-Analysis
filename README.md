@@ -36,6 +36,7 @@ Note: This is a sample practice dataset, not real D-Mart company data.
 - Wholesaler sales grew 40% in 2022 while Online sales stayed flat.
 - Product44 and Product23 sell well but earn only 7.41% and 5.66% margin, against a company average of 17.17%.
 - Cash and Online payments are almost equally used (264 vs 263 records).
+- No clear monthly pattern: months swing mostly because of the number of sales records (for example November 2021 had 13 records, November 2022 had 27).
 
 Full list of 8 insights is in the Insights tab of the Excel file and in insights.csv.
 
