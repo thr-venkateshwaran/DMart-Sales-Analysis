@@ -45,6 +45,22 @@ Full list of 8 insights is in the Insights tab of the Excel file and in insights
 - AI margin error: An AI tool gave wrong profit margins for categories (copied from one unrelated row). I recalculated them (for example Category04 is 18.46%, not 25.37%).
 - Wrong label: "Orders" was used for row counts. The data has no order ID, so I renamed it "Sales Records".
 
+## SQL Analysis
+
+I repeated the analysis in SQLite (DB Browser) to practise SQL and cross-check my Excel numbers. Queries are in the `sql/` folder. Some queries were drafted with AI help and verified by me against the Excel results.
+
+Skills practised: GROUP BY, HAVING, CASE WHEN, INNER JOIN, LEFT JOIN, subqueries.
+
+Key results (SQL matched Excel):
+- 527 sales records, 4,280 units, $401,411.92 sales, $68,907.92 profit
+- Margin rose from 16.19% (2021) to 18.02% (2022)
+- 9 products have above-average sales but below-average margin (company margin 17.17%)
+- Wholesaler sales grew 40.3% (profit +71.2%), Direct Sales +19.4%, Online sales -2.2%
+- Cash payments grew 24.1%, Online payments grew 5.5%
+- New York: 3rd highest sales but 14.61% margin, below the 17.17% average
+
+Note: sample dataset, not real company data.
+
 ## How I Used AI
 I used AI tools to help draft tables and insights. I verified every number against the source data and corrected the errors listed above.
 
@@ -55,7 +71,6 @@ I used AI tools to help draft tables and insights. I verified every number again
 - Insights.csv: written insights
 
 ## Next Steps
-- Answer the same questions with SQL
 - Build a Power BI dashboard
 
 ## About Me
