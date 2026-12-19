@@ -1,6 +1,6 @@
 # D-Mart Style Retail Sales Analysis (2021-2022)
 
-A practice project analysing a sample retail sales dataset (527 sales records, 44 products, 5 categories, 3 sales channels, 23 locations) to answer business questions a manager would ask. Built with Google Sheets / Excel. SQL and Power BI parts are coming next.
+A practice project analysing a sample retail sales dataset (527 sales records, 44 products, 5 categories, 3 sales channels, 23 locations) to answer business questions a manager would ask. Built with Google Sheets / Excel and SQL. Power BI parts is coming next.
 
 Note: This is a sample practice dataset, not real D-Mart company data.
 
